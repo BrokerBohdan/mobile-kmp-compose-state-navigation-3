@@ -4,9 +4,9 @@
 
 1. Markdown style
 ```md
-[![Watch the video](https://img.youtube.com/vi/dQw4w9WgXcQ/default.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[![Watch the video](https://img.youtube.com/vi/dQw4w9WgXcQ/default.jpg)](https://youtu.be/nFQb6QQ52nc)
 ```
-[![Watch the video](https://img.youtube.com/vi/dQw4w9WgXcQ/default.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[![Watch the video](https://img.youtube.com/vi/dQw4w9WgXcQ/default.jpg)](https://youtu.be/nFQb6QQ52nc)
 
 2. HTML style
 ```html
