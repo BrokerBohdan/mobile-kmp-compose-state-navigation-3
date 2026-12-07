@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="app_title">Калькулятор зарплатні</string>
+    <string name="base_salary">Базова зарплатня</string>
+    <string name="experience">Досвід роботи (роки)</string>
+    <string name="efficiency">Коефіцієнт ефективності (0–1)</string>
+    <string name="developer">Розробник</string>
+    <string name="designer">Дизайнер</string>
+    <string name="get_salary">Отримати зарплатню</string>
+    <string name="result_title">Ваш рівень зарплатні</string>
+    <string name="salary_amount">Розрахована зарплатня</string>
+    <string name="return_button">Повернутись</string>
+    <string name="junior">Junior</string>
+    <string name="middle">Middle</string>
+    <string name="senior">Senior</string>
+    <string name="oligarch">Oligarch</string>
+    <string name="invalid_efficiency">Введіть значення від 0 до 1</string>
+    <string name="enter_value">Це поле обов'язкове</string>
+    <string name="tap_image">Натисніть на зображення, щоб побачити зарплатню</string>
+</resources>

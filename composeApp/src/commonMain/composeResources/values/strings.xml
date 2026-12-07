@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="app_title">Salary Calculator</string>
+    <string name="base_salary">Base salary</string>
+    <string name="experience">Work experience (years)</string>
+    <string name="efficiency">Efficiency (0–1)</string>
+    <string name="developer">Developer</string>
+    <string name="designer">Designer</string>
+    <string name="get_salary">Get salary</string>
+    <string name="result_title">Your salary level</string>
+    <string name="salary_amount">Calculated salary</string>
+    <string name="return_button">Return</string>
+    <string name="junior">Junior</string>
+    <string name="middle">Middle</string>
+    <string name="senior">Senior</string>
+    <string name="oligarch">Oligarch</string>
+    <string name="invalid_efficiency">Enter a value from 0 to 1</string>
+    <string name="enter_value">This field is required</string>
+    <string name="tap_image">Tap the image to see your salary</string>
+</resources>
